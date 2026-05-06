@@ -1,0 +1,210 @@
+﻿LoginPage: # 登录页元素
+  login_type_locator: '//a[text()="账号密码登录"]'
+  login_host_locator: '.ant-select-selection__rendered'
+
+  login_host_name_locator: '//li[text()="{}"]'
+
+  login_username_locator: '//input[@placeholder="请输入用户名"]'
+  login_password_locator: '//input[@placeholder="请输入密码"]'
+  login_button_locator: '.ant-btn.ant-btn-primary'
+
+MainPage:  # 主页元素
+  main: 'a[href="/dashboard"]'
+  caseMM: '//div[@class="ant-menu-submenu-title" and .//span[text()="案件管理"]]'
+  case_list: 'a[href="/case-manage/case-list"]'
+  capital_MM: '//*[text()="资金管理"]'
+  capital_sheanjin: 'a[href="/funds-manage/case-bill"]'
+  basic_config: '//*[text()="基础配置"]'
+  business_config: 'a[href="/base-set/business-type"]'
+  review_config: '//*[text()="审核业务配置"]'
+  bank_MM: '//*[text()="银行对账"]'
+  bank_statement: 'a[href="/bank-manage/flow"]'
+
+CaseListPage:  # 案件管理页元素
+  add_case: '//*[text()="手动新增案件"]'
+  first_case_no: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(3)'
+  first_case_detail: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(1) a:nth-child(1)'
+
+CaseDetailPage:
+  handle_button: '//button[span[text()="涉案款处置"]]'
+
+
+AddCasePage:  # 新增案件页元素
+  case_number: '//span[@title="案件代号"]/../../..//input'
+  case_nature: '//*[@title="案件性质"]/parent::div/following-sibling::div[1]'
+  case_nature_idx1: '//li[text()=" 违纪 "]'
+  case_nature_idx2: '//li[text()=" 违法犯罪 "]'
+  case_status: '//*[@title="案件状态"]/parent::div/following-sibling::div[1]'
+  case_status_idx: '//li[text()=" 在办 "]'
+  case_detail: '//textarea'
+  add: '.row-center.ant-row>button:nth-of-type(2)'
+  visible_select_option: '//div[contains(@class,"ant-select-dropdown") and not(contains(@class,"ant-select-dropdown-hidden"))]//li[normalize-space(.)="{}"]'
+  visible_select_dropdown: '//div[contains(@class,"ant-select-dropdown") and not(contains(@class,"ant-select-dropdown-hidden"))]'
+  empty_select_dropdown: '//div[contains(@class,"ant-select-dropdown") and not(contains(@class,"ant-select-dropdown-hidden"))]//*[contains(text(),"无数据") or contains(text(),"暂无数据") or contains(text(),"No Data")]'
+  cancel_button: '//button[span[text()="取 消"] or contains(.,"取 消")]'
+  reopen_add_case: '//*[text()="手动新增案件"]'
+
+CaseCommonFuns: # 保证金涉案金通用元素
+  first_document_no: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(5)'
+  first_gaozhishu_button: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(1) a:nth-child(2)>span'
+  first_amount: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(7)'
+  reset_button: '//*[text()="重 置"]'
+  handle_case: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(18) a:nth-child(2)>span'
+  turnover_bill: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(18) a:nth-child(2)>span'
+  order_statue: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(10)'
+  order_sub_status: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(11)'
+  account_name: '//*[@title="账户名称"]/parent::div/following-sibling::div[1]//input'
+  account_no: '//*[@title="收款卡号"]/parent::div/following-sibling::div[1]//input'
+  depsit_bank: '//*[@title="开户行"]/parent::div/following-sibling::div[1]//span[@class="ant-select-arrow"]'
+  depsit_bank_input: '//*[@title="开户行"]/parent::div/following-sibling::div[1]//input'
+  turnover_button: '.ant-modal-footer button:nth-of-type(2)'
+
+  
+GaozhishuPage:
+  receive_account: 'table>tr:nth-child(1)>th:nth-child(2)'
+  receive_account_no_RMB: 'table>tr:nth-child(2)>th:nth-child(2)'
+  receive_account_no_HKD: 'table>tr:nth-child(3)>th:nth-child(2)'
+  receive_account_no_USD: 'table>tr:nth-child(4)>th:nth-child(2)'
+  receive_account_no_EUR: 'table>tr:nth-child(5)>th:nth-child(2)'
+  amount: 'table>tr:nth-child(5)>th:nth-child(2)>span:nth-child(2)'
+  remark: 'table>tr:nth-child(12)>th:nth-child(2)>span'
+  close_button: '//*[text()="关 闭"]'
+
+CasebillHandlePage:
+  handle_type: '//*[@title="处置类型"]/parent::div/following-sibling::div[1]'
+  handle_fun: '//*[@title="处置方式"]/parent::div/following-sibling::div[1]'
+  turnover_type: '//*[@title="上缴类型"]/parent::div/following-sibling::div[1]'
+  next_button1: '//*[text()="下一步"]'  # 记得等待几秒再进行下一步
+  amount: '.ant-table-tbody>tr:nth-child(1)>td:nth-child(8) input'
+  amount_text: '.ant-modal input'
+  amount_ok: '.ant-modal-footer button:nth-of-type(2)'
+
+  receive_unit: '//*[@title="单位名称"]/parent::div/following-sibling::div[1]//input'
+  receive_unit_type: '//*[@title="单位类型"]/parent::div/following-sibling::div[1]'
+
+  receive_person: '//*[@title="领取人姓名"]/parent::div/following-sibling::div[1]//input'
+
+  account_name: '//*[@title="账户名称"]/parent::div/following-sibling::div[1]//input'
+  account_no: '//*[@title="收款卡号"]/parent::div/following-sibling::div[1]//input'
+  depsit_bank: '//*[@title="开户行"]/parent::div/following-sibling::div[1]//span[@class="ant-select-arrow"]'
+  depsit_bank_input: '//*[@title="开户行"]/parent::div/following-sibling::div[1]//input'
+  remark: '//*[@title="备注"]/parent::div/following-sibling::div[1]//input'
+  submit_button: '//*[text()="提 交"]'
+
+  
+
+SheanjinPage:  # 涉案金账单页面元素
+  add_sheanjin: '//*[text()="新增交款"]'
+
+
+AddSheanjinPage:  # 新增涉案金账单页面元素
+  amount: '.ant-input-number input' # 金额
+  choose_case_no: '//*[@title="案件编号"]/parent::div/following-sibling::div[1]//button[1]'
+  select_case_no: '//tbody[@class="ant-table-tbody"]//tr[1]/td[2]/preceding-sibling::td[1]/descendant::label'
+  confirm: '//span[text()="确认选择"]'
+  document_no: '//*[@title="文书字号"]/parent::div/following-sibling::div[1]//input'
+  suspect: '//*[@title="嫌疑人"]/parent::div/following-sibling::div[1]'
+  bill_source: '//*[@title="资金来源"]/parent::div/following-sibling::div[1]'
+  approval_date: '//*[@title="批准日期"]/parent::div/following-sibling::div[1]'
+  approval_date_idx: '.ant-calendar-today-btn'
+  upload: '.upload-text'
+  document_upload: '.lc-ant-upload-text'
+  document_upload_confirm: '.ant-modal-footer button:nth-of-type(2)'
+  next_button1: '//*[text()="下一步"]'  # 记得等待几秒再进行下一步
+  next_button2: '.btn button:nth-of-type(4)'
+
+
+BusinessConfigPage:
+  add: '//*[text()="添 加"]'
+  treasury_row: '//tr[td[1][contains(normalize-space(.),"�永���Ͻɹ���")]]'
+  row_first_op: './/a[1]'
+  config_detail_close: '//button[contains(., "��") and contains(., "��")]'
+
+AddBusinessPage:
+  business_name: '//*[@title="处置类型名称"]/parent::div/following-sibling::div[1]//input'
+  enable: '//*[@title="启用状态"]/parent::div/following-sibling::div[1]'
+  enable_idx: '//li[text()="启用"]'
+
+  business_type: '//*[@title="业务资金类型"]/parent::div/following-sibling::div[1]'
+  business_type_idx: '//li[text()="{}"]' #资金类型
+
+  basic_type: '//*[@title="基础业务"]/parent::div/following-sibling::div[1]'
+  basic_type_idx: '//li[text()="{}"]' #资金业务类型
+
+  police_allow: '//*[@title="负责人可操作入账"]/parent::div/following-sibling::div[1]'
+  police_allow_idx: '//li[text()="是"]' # 1可操作入账,2
+  select_role: '//*[text()="请选择角色"]'
+  select_role_idx: '//li[text()="管理员"]' #1管理员
+
+  manual_operation: '//*[@title="是否手动打款"]/parent::div/following-sibling::div[1]'
+  maqual_operation_idx: '//li[text()="否"]' # 1是 2否
+
+  handover_mode: '//*[@title="上缴模式"]/parent::div/following-sibling::div[1]'
+
+
+  select_role1: '//*[@title="选择角色"]/parent::div/following-sibling::div[1]'
+  select_role_idx1: '//li[text()="管理员"]'
+
+  bank_need: '//*[text()="选择收款方开户行是否必填"]'
+  bank_need_idx: '//li[text()="必填"]'
+
+  bank_huizhi: '//*[@title="银行回执"]/parent::div/following-sibling::div[1]'
+  bank_huizhi_idx: '//li[text()="展示"]'
+
+  bank_huidan: '//*[@title="银行回单"]/parent::div/following-sibling::div[1]'
+  bank_huidan_idx: '//li[text()="展示"]'
+  remark: 'textarea[class="ant-input"]'
+  confirm: '//*[text()="保 存"]'
+
+BankStatementPage:
+  get_bank_statement: '//span[text()="获取流水"]'
+  main_count: '//*[@title="主账户"]/parent::div/following-sibling::div[1]'
+  main_count_option: '//li[contains(text(),"{}")]'
+  get_date: '//*[@title="选择日期"]/parent::div/following-sibling::div[1]'
+  get_data_btn: '.ant-modal-footer button:nth-of-type(2)'
+  get_bank_statement_page: '.ant-modal-content'
+
+
+TransferCasebillPage:  # 涉案金移交（移交司法机关）流程专用元素
+  transfer_handle_type: '//*[@title="处置类型"]/parent::div/following-sibling::div[1]'  # 第一步：处置类型下拉
+  transfer_handle_fun: '//*[@title="处置方式"]/parent::div/following-sibling::div[1]'  # 第一步：处置方式下拉
+  transfer_select_option: '//li[normalize-space(text())="{}"]'  # 通用下拉选项，按可见文本点选
+  transfer_next_button: '//*[text()="下一步"]'  # 第一步进入第二步
+  transfer_total_amount: '//*[contains(text(),"合计移交")]'  # 第二步加载完成标记
+  transfer_amount_input: '//tr[td[contains(normalize-space(.),"{}")]]//input'  # 按币种行定位金额输入框
+  transfer_amount_dialog_input: '.ant-modal input'  # 金额编辑弹窗输入框
+  transfer_amount_dialog_confirm: '.ant-modal-footer button:nth-of-type(2)'  # 金额编辑弹窗确认
+  transfer_unit_name: '//*[@title="单位名称"]/parent::div/following-sibling::div[1]//input'  # 接收单位名称
+  transfer_unit_type: '//*[@title="单位类型"]/parent::div/following-sibling::div[1]'  # 单位类型下拉
+  transfer_contact_name: '//*[@title="联系人姓名"]/parent::div/following-sibling::div[1]//input'  # 联系人姓名
+  transfer_contact_mobile: '//*[@title="联系人手机号"]/parent::div/following-sibling::div[1]//input'  # 联系人手机号
+  transfer_account_name: '//*[@title="账户名称"]/parent::div/following-sibling::div[1]//input'  # 收款账户名称
+  transfer_account_no: '//*[@title="收款卡号"]/parent::div/following-sibling::div[1]//input'  # 收款卡号
+  transfer_bank: '//*[@title="银行"]/parent::div/following-sibling::div[1]'  # 开户行下拉
+  transfer_bank_input: '//*[@title="银行"]/parent::div/following-sibling::div[1]//input'  # 开户行搜索输入框
+  depsit_bank: '//*[@title="开户行"]/parent::div/following-sibling::div[1]//span[@class="ant-select-arrow"]'
+  depsit_bank_input: '//*[@title="开户行"]/parent::div/following-sibling::div[1]//input'
+  transfer_remark: '//*[@title="备注"]/parent::div/following-sibling::div[1]//input'  # 备注输入框
+  transfer_submit_button: '//*[text()="提交"]'
+
+ForfeitCasebillPage:  # 罚没下账流程专用元素
+  forfeit_handle_type: '//*[@title="处置类型"]/parent::div/following-sibling::div[1]'  # 第一步：处置类型下拉
+  forfeit_handle_fun: '//*[@title="处置方式"]/parent::div/following-sibling::div[1]'  # 第一步：处置方式下拉
+  forfeit_fine_type: '//*[contains(text(),"罚没类型")]/parent::div/following-sibling::div[1]'  # 第一步：罚没类型下拉
+  forfeit_select_option: '//li[normalize-space(text())="{}"]'  # 通用下拉选项
+  forfeit_next_button: '//*[text()="下一步"]'  # 进入第二步
+  forfeit_submit_button: '//button[contains(., "提") and contains(., "交")]'
+
+
+
+
+TreasuryCasebillPage:
+  treasury_handle_type: '//*[@title="处置类型"]/parent::div/following-sibling::div[1]'
+  treasury_handle_fun: '//*[@title="处置方式"]/parent::div/following-sibling::div[1]'
+  treasury_turnover_type: '//*[@title="上缴类型"]/parent::div/following-sibling::div[1]'
+  treasury_select_option: '//div[contains(@class,"ant-select-dropdown") and not(contains(@class,"ant-select-dropdown-hidden"))]//li[normalize-space(text())="{}"]'
+  treasury_code_input: '//*[@title="非税缴款码"]/parent::div/following-sibling::div[1]//input'
+  treasury_check_button: '//button[contains(., "校") and contains(., "验")]'
+  treasury_code_check_result: '//div[@class="validating"]/button[contains(@class, "ant-btn-primary") and contains(span/text(), "刷新校验结果")]'
+  treasury_next_button: '//*[text()="下一步"]'
+  treasury_submit_button: '//button[contains(., "提") and contains(., "交")]'

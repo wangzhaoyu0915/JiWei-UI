@@ -1,0 +1,9 @@
+pytest==7.4.3
+pytest-assume==2.4.3
+allure-pytest
+playwright==1.58.0
+PyYAML==6.0.1
+requests==2.31.0
+PyAutoGUI==0.9.54
+pyperclip==1.8.2
+pycryptodomex

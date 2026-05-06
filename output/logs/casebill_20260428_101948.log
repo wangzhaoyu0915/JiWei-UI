@@ -1,0 +1,53 @@
+2026-04-28 10:19:49,basepage(line:32),INFO||打开url地址:http://192.168.1.172/
+2026-04-28 10:19:51,basepage(line:36),INFO||定位元素://a[text()="账号密码登录"]
+2026-04-28 10:19:51,basepage(line:36),INFO||定位元素:.ant-select-selection__rendered
+2026-04-28 10:19:51,basepage(line:36),INFO||定位元素://li[text()="纪委V1.4.2"]
+2026-04-28 10:19:51,basepage(line:36),INFO||定位元素://input[@placeholder="请输入用户名"]
+2026-04-28 10:19:51,basepage(line:36),INFO||定位元素://input[@placeholder="请输入密码"]
+2026-04-28 10:19:51,basepage(line:36),INFO||定位元素:.ant-btn.ant-btn-primary
+2026-04-28 10:19:51,basepage(line:36),INFO||定位元素:.logout-text
+2026-04-28 10:19:52,basepage(line:36),INFO||定位元素://div[@class="ant-menu-submenu-title" and .//span[text()="案件管理"]]
+2026-04-28 10:19:52,basepage(line:36),INFO||定位元素:a[href="/case-manage/case-list"]
+2026-04-28 10:19:53,basepage(line:36),INFO||定位元素://*[text()="手动新增案件"]
+2026-04-28 10:19:55,basepage(line:36),INFO||定位元素://span[@title="案件代号"]/../../..//input
+2026-04-28 10:19:55,basepage(line:36),INFO||定位元素://*[@title="案件性质"]/parent::div/following-sibling::div[1]
+2026-04-28 10:19:56,basepage(line:36),INFO||定位元素://*[@title="案件状态"]/parent::div/following-sibling::div[1]
+2026-04-28 10:19:56,basepage(line:36),INFO||定位元素://button[span[text()="取 消"] or contains(.,"取 消")]
+2026-04-28 10:19:57,basepage(line:36),INFO||定位元素://*[text()="手动新增案件"]
+2026-04-28 10:20:00,basepage(line:36),INFO||定位元素://span[@title="案件代号"]/../../..//input
+2026-04-28 10:20:00,basepage(line:36),INFO||定位元素://*[@title="案件性质"]/parent::div/following-sibling::div[1]
+2026-04-28 10:20:00,basepage(line:36),INFO||定位元素://*[@title="案件状态"]/parent::div/following-sibling::div[1]
+2026-04-28 10:20:01,basepage(line:36),INFO||定位元素://textarea
+2026-04-28 10:20:01,basepage(line:36),INFO||定位元素:.row-center.ant-row>button:nth-of-type(2)
+2026-04-28 10:20:06,basepage(line:36),INFO||定位元素:.ant-table-tbody>tr:nth-child(1)>td:nth-child(3)
+2026-04-28 10:20:06,basepage(line:36),INFO||定位元素://*[text()="资金管理"]
+2026-04-28 10:20:06,basepage(line:36),INFO||定位元素:a[href="/funds-manage/case-bill"]
+2026-04-28 10:20:12,basepage(line:36),INFO||定位元素://*[text()="重 置"]
+2026-04-28 10:20:12,basepage(line:36),INFO||定位元素:.ant-table-tbody>tr:nth-child(1)>td:nth-child(1) a:nth-child(2)>span
+2026-04-28 10:20:12,basepage(line:36),INFO||定位元素:.ant-table-tbody>tr:nth-child(1)>td:nth-child(1) a:nth-child(2)>span
+2026-04-28 10:20:13,basepage(line:36),INFO||定位元素:table>tr:nth-child(1)>th:nth-child(2)
+2026-04-28 10:20:13,basepage(line:36),INFO||定位元素:table>tr:nth-child(2)>th:nth-child(2)
+2026-04-28 10:20:13,basepage(line:36),INFO||定位元素:table>tr:nth-child(3)>th:nth-child(2)
+2026-04-28 10:20:13,basepage(line:36),INFO||定位元素:table>tr:nth-child(4)>th:nth-child(2)
+2026-04-28 10:20:13,basepage(line:36),INFO||定位元素:table>tr:nth-child(5)>th:nth-child(2)
+2026-04-28 10:20:13,basepage(line:36),INFO||定位元素://*[text()="关 闭"]
+2026-04-28 10:20:22,basepage(line:36),INFO||定位元素://*[text()="银行对账"]
+2026-04-28 10:20:22,basepage(line:36),INFO||定位元素:a[href="/bank-manage/flow"]
+2026-04-28 10:20:23,basepage(line:36),INFO||定位元素://span[text()="获取流水"]
+2026-04-28 10:20:23,basepage(line:36),INFO||定位元素://*[@title="主账户"]/parent::div/following-sibling::div[1]
+2026-04-28 10:20:23,basepage(line:36),INFO||定位元素://li[contains(text(),"人民币主账户")]
+2026-04-28 10:20:24,basepage(line:36),INFO||定位元素://*[@title="选择日期"]/parent::div/following-sibling::div[1]
+2026-04-28 10:20:24,basepage(line:36),INFO||定位元素:.ant-modal-footer button:nth-of-type(2)
+2026-04-28 10:20:24,basepage(line:36),INFO||定位元素:.ant-modal-content
+2026-04-28 10:20:44,basepage(line:36),INFO||定位元素://span[text()="获取流水"]
+2026-04-28 10:20:44,basepage(line:36),INFO||定位元素://*[@title="主账户"]/parent::div/following-sibling::div[1]
+2026-04-28 10:20:45,basepage(line:36),INFO||定位元素://li[contains(text(),"港币主账户")]
+2026-04-28 10:20:45,basepage(line:36),INFO||定位元素://*[@title="选择日期"]/parent::div/following-sibling::div[1]
+2026-04-28 10:20:45,basepage(line:36),INFO||定位元素:.ant-modal-footer button:nth-of-type(2)
+2026-04-28 10:20:45,basepage(line:36),INFO||定位元素:.ant-modal-content
+2026-04-28 10:21:05,basepage(line:36),INFO||定位元素://span[text()="获取流水"]
+2026-04-28 10:21:05,basepage(line:36),INFO||定位元素://*[@title="主账户"]/parent::div/following-sibling::div[1]
+2026-04-28 10:21:05,basepage(line:36),INFO||定位元素://li[contains(text(),"美元主账户")]
+2026-04-28 10:21:05,basepage(line:36),INFO||定位元素://*[@title="选择日期"]/parent::div/following-sibling::div[1]
+2026-04-28 10:21:06,basepage(line:36),INFO||定位元素:.ant-modal-footer button:nth-of-type(2)
+2026-04-28 10:21:06,basepage(line:36),INFO||定位元素:.ant-modal-content

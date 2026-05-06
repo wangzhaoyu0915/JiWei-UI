@@ -1,0 +1,13 @@
+2026-04-28 11:24:03,362,basepage.open_url(line:33),INFO||打开url地址:http://192.168.1.172/
+2026-04-28 11:24:09,971,addCasePage.add_case(line:54),INFO||开始新增案件，第1次尝试，案件代号：Test202604286377
+2026-04-28 11:24:10,015,addCasePage.select_dropdown_option(line:12),INFO||选择下拉选项：违纪
+2026-04-28 11:24:10,663,addCasePage.select_dropdown_option(line:26),INFO||下拉选项选择成功：违纪
+2026-04-28 11:24:10,663,addCasePage.select_dropdown_option(line:12),INFO||选择下拉选项：在办
+2026-04-28 11:24:11,241,addCasePage.select_dropdown_option(line:20),WARNING||下拉选项“在办”无数据，准备取消并重新进入新增案件页面
+2026-04-28 11:24:11,253,addCasePage.reopen_add_case_page(line:46),WARNING||取消当前新增案件页面，并重新点击“手动新增案件”
+2026-04-28 11:24:14,667,addCasePage.add_case(line:54),INFO||开始新增案件，第2次尝试，案件代号：Test202604286377
+2026-04-28 11:24:14,698,addCasePage.select_dropdown_option(line:12),INFO||选择下拉选项：违纪
+2026-04-28 11:24:15,319,addCasePage.select_dropdown_option(line:26),INFO||下拉选项选择成功：违纪
+2026-04-28 11:24:15,320,addCasePage.select_dropdown_option(line:12),INFO||选择下拉选项：在办
+2026-04-28 11:24:16,131,addCasePage.select_dropdown_option(line:26),INFO||下拉选项选择成功：在办
+2026-04-28 11:24:16,379,addCasePage.add_case(line:65),INFO||新增案件已提交，案件代号：Test202604286377

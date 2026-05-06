@@ -1,0 +1,13 @@
+2026-04-28 11:34:53,652,loginpage.open_caseManagment_url(line:13),INFO||打开登录页：http://192.168.1.172/
+2026-04-28 11:34:53,653,basepage.open_url(line:33),INFO||打开url地址:http://192.168.1.172/
+2026-04-28 11:34:55,929,loginpage.login_caseManagment_page(line:18),INFO||开始登录系统，租户：纪委V1.4.2，用户名：admin
+2026-04-28 11:34:56,376,loginpage.login_caseManagment_page(line:25),INFO||登录操作已提交，租户：纪委V1.4.2，用户名：admin
+2026-04-28 11:34:57,276,mainpage.open_casemanagepage(line:24),INFO||进入案件管理页面
+2026-04-28 11:34:58,095,caseListPage.add_casepage(line:20),INFO||点击手动新增案件按钮
+2026-04-28 11:35:00,323,addCasePage.add_case(line:54),INFO||开始新增案件，第1次尝试，案件代号：Test202604283548
+2026-04-28 11:35:00,375,addCasePage.select_dropdown_option(line:12),INFO||选择下拉选项：违纪
+2026-04-28 11:35:01,047,addCasePage.select_dropdown_option(line:26),INFO||下拉选项选择成功：违纪
+2026-04-28 11:35:01,048,addCasePage.select_dropdown_option(line:12),INFO||选择下拉选项：在办
+2026-04-28 11:35:01,678,addCasePage.select_dropdown_option(line:26),INFO||下拉选项选择成功：在办
+2026-04-28 11:35:01,782,addCasePage.add_case(line:65),INFO||新增案件已提交，案件代号：Test202604283548
+2026-04-28 11:35:06,803,caseListPage.get_first_case_number(line:28),INFO||获取列表第一条案件编号：Test202604283548

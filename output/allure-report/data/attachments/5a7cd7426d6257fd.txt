@@ -1,0 +1,4 @@
+INFO     autotest:loginpage.py:13 打开登录页：http://192.168.1.172/
+INFO     autotest:basepage.py:33 打开url地址:http://192.168.1.172/
+INFO     autotest:loginpage.py:18 开始登录系统，租户：纪委V1.4.2，用户名：admin
+INFO     autotest:loginpage.py:25 登录操作已提交，租户：纪委V1.4.2，用户名：admin

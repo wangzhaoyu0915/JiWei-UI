@@ -1,0 +1,15 @@
+INFO     autotest:mainpage.py:24 进入案件管理页面
+INFO     autotest:caseListPage.py:20 点击手动新增案件按钮
+INFO     autotest:addCasePage.py:54 开始新增案件，第1次尝试，案件代号：Test202604289857
+INFO     autotest:addCasePage.py:12 选择下拉选项：违纪
+INFO     autotest:addCasePage.py:26 下拉选项选择成功：违纪
+INFO     autotest:addCasePage.py:12 选择下拉选项：在办
+WARNING  autotest:addCasePage.py:20 下拉选项“在办”无数据，准备取消并重新进入新增案件页面
+WARNING  autotest:addCasePage.py:46 取消当前新增案件页面，并重新点击“手动新增案件”
+INFO     autotest:addCasePage.py:54 开始新增案件，第2次尝试，案件代号：Test202604289857
+INFO     autotest:addCasePage.py:12 选择下拉选项：违纪
+INFO     autotest:addCasePage.py:26 下拉选项选择成功：违纪
+INFO     autotest:addCasePage.py:12 选择下拉选项：在办
+INFO     autotest:addCasePage.py:26 下拉选项选择成功：在办
+INFO     autotest:addCasePage.py:65 新增案件已提交，案件代号：Test202604289857
+INFO     autotest:caseListPage.py:28 获取列表第一条案件编号：Test202604289857
